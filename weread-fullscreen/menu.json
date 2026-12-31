@@ -1,0 +1,46 @@
+{
+	"items": [
+		{
+			"name": "微信读书全屏",
+			"priority": -10,
+			"items": [
+				{
+					"name": "启动全屏微信读书",
+					"priority": 1,
+					"action": "./bin/start-weread.sh",
+					"exitmenu": false
+				},
+				{
+					"name": "启动全屏微信读书（继续上次页面）",
+					"priority": 2,
+					"action": "./bin/start-last.sh",
+					"exitmenu": false
+				},
+				{
+					"name": "启动全屏微信读书（纯净模式/不改样式）",
+					"priority": 3,
+					"action": "./bin/start-pure.sh",
+					"exitmenu": false
+				},
+				{
+					"name": "恢复 Kindle 界面与浏览器",
+					"priority": 4,
+					"action": "./bin/restore.sh",
+					"exitmenu": false
+				},
+				{
+					"name": "测试：书架页 30 秒自动退出并截图",
+					"priority": 5,
+					"action": "./bin/test-autoexit.sh",
+					"exitmenu": false
+				},
+				{
+					"name": "测试：当前阅读页 22 秒自动退出并截图",
+					"priority": 6,
+					"action": "./bin/test-reader.sh",
+					"exitmenu": false
+				}
+			]
+		}
+	]
+}
