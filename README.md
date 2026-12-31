@@ -22,12 +22,20 @@
 
 ## 安装方法
 
-### 前置条件
+### 🤖 AI Agent 一键自动安装（推荐）
+
+仓库根目录提供了面向 AI Agent（Claude Code / Codex / Antigravity / Cursor 等）的标准化安装指南 **[AGENTS.md](AGENTS.md)**。将 Kindle 连接电脑后，直接对你的 AI Agent 说：
+
+> 请阅读 `https://raw.githubusercontent.com/troyec/kindle-weread-fullscreen/main/AGENTS.md` 并按步骤把微信读书全屏插件安装到我连接的 Kindle 上。
+
+### 手动安装
+
+#### 前置条件
 - 已越狱且安装 **KUAL** 的 Kindle（已在 KPW4 5.10.1.3 验证，理论上兼容其他 5.10.x～5.15.x Mesquite 浏览器固件）。
 - **建议先在 Kindle 自带普通浏览器中打开 `https://r.qq.com/` 完成一次微信扫码登录**（保持登录态后再用全屏模式体验最佳）。
 
-### 安装步骤
-1. 从本仓库的 **[Releases](../../releases)** 下载最新压缩包（或直接克隆本仓库）。
+#### 安装步骤
+1. 从本仓库的 **[Releases](../../releases)** 下载最新压缩包（`weread-fullscreen-v1.0.0.zip`）。
 2. 用数据线将 Kindle 连接电脑。
 3. 将整个 `weread-fullscreen` 文件夹复制到 Kindle 根目录的 `extensions/` 下，最终路径应为：
    ```text
@@ -45,7 +53,10 @@
        ├── test-autoexit.sh
        └── test-reader.sh
    ```
-   > **macOS 用户提示**：不要在 `weread-fullscreen/` 目录中残留 macOS 自动生成的 `._*` 隐藏文件（建议使用 Release 压缩包直接解压，或使用 `COPYFILE_DISABLE=1 cp -RX` 复制）。
+   > **macOS 用户提示**：macOS 解压或复制到 Kindle FAT32 分区后可能自动产生 `._*` 隐藏文件，安装后建议执行一次清理：
+   > ```bash
+   > find /Volumes/Kindle/extensions/weread-fullscreen \( -name '._*' -o -name '.DS_Store' \) -delete
+   > ```
 4. 安全弹出 Kindle 并拔掉数据线。
 5. 打开 **KUAL → 微信读书全屏** 即可使用。
 
